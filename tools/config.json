@@ -1,0 +1,33 @@
+{
+ "n": 3812,
+ "name": "Caption Timing Studio",
+ "function": "hands-on captions & transcripts trainer with progressive exercises and immediate feedback",
+ "palette": "#4ade80",
+ "layout": "dial",
+ "port": 38120,
+ "defaults": [
+  5.0,
+  27.0,
+  8.0,
+  70.0
+ ],
+ "result": [
+  135.0,
+  40.0,
+  28.0,
+  20.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Exercises per session",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Practice minutes per week",
+  "Exercises per week",
+  "Successful exercises per week",
+  "Sessions in 4 weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 28 #4ade8045 16 28 16 18 20 V96 #4ade8030 92 46 92 60 102 #4ade8074 92 90 92 102 96 V20 #4ade8092 16 75 16 60 28Z\" fill=\"#4ade80\"/></svg>"
+}
